@@ -1,0 +1,4 @@
+streamlit
+google-generativeai
+newsapi-python
+python-dotenv
